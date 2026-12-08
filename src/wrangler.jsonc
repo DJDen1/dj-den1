@@ -1,0 +1,13 @@
+
+{
+  "name": "dj-den1-app",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-08",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "dj-den1-db",
+      "database_id": "397cded0-78c6-494b-b520-f0f98e47fd8c"
+    }
+  ]
+}
